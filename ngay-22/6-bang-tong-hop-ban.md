@@ -11,7 +11,7 @@ Mỗi ngành trong bàn một dòng; hai người cùng ngành thì gộp chung 
 
 | Ngành | Mức độ high stakes | Harm hay lặp lại | Layer hay bắt đầu lỗi | Human in the loop hoặc guardrail |
 |---|---|---|---|---|
-| <!-- Điền: ngành (người mang) --> | <!-- Điền: Snapshot dòng 2 --> | <!-- Điền: harm lens trong case đã làm --> | <!-- Điền: Harm Map trường 4, ghi rõ nếu là giả thuyết --> | <!-- Điền: Snapshot dòng 4 --> |
+| Mobility / autonomous driving (Đặng Việt Anh) | Cao. AI trực tiếp quyết định thao tác lái và phanh, ảnh hưởng tính mạng; người đi đường không biết và không phản đối được trước, hậu quả không đảo ngược (Snapshot dòng 2) | Injury (tử vong); phụ: financial loss và legal exposure cho công ty và người vận hành (case 1 Uber, Harm Map trường 6) | Case 1 Uber: Model (không phân loại đúng người đi bộ), khuếch đại ở Safety system (không phanh khẩn cấp) và Giao diện (không báo người giám sát). Có căn cứ từ báo cáo NTSB; cách ghép vào 4 lớp là của tôi (Harm Map trường 4) | Cao. Người giám sát trên xe theo dõi liên tục, có quyền phanh và tiếp quản; đơn vị vận hành xem lại nhật ký và video sau mỗi chuyến; cơ quan cấp phép xét rủi ro trước khi thử nghiệm. Review chỉ là hình thức nếu hệ thống không phanh mà chờ người can thiệp (Snapshot dòng 4) |
 | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
 | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
 
