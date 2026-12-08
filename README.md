@@ -90,7 +90,7 @@ Giờ tính từ lúc bắt đầu thực hành; trên lịch của slide (trang
 
 - Họ và tên: Đặng Việt Anh
 - Mã học viên: 2A202603685
-- Lớp: <!-- Điền -->
+- Lớp: 3A
 - Ngành đã chọn: Mobility / autonomous driving
 
 | Mục | File |
